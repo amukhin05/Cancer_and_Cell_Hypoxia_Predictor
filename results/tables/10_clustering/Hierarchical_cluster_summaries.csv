@@ -1,0 +1,5 @@
+dataset,method,setting,cluster,n_cells,dominant_label,dominant_fraction,interpretation
+MCF7_SmartSeq,Hierarchical,2,0,127,Normoxia,0.9921259842519685,clear label-skewed clusters
+MCF7_SmartSeq,Hierarchical,2,1,123,Hypoxia,1.0,clear label-skewed clusters
+HCC1806_SmartSeq,Hierarchical,2,0,170,Hypoxia,0.5176470588235295,mixed clusters
+HCC1806_SmartSeq,Hierarchical,2,1,12,Hypoxia,0.75,mixed clusters

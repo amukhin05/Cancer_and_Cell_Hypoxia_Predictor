@@ -1,0 +1,5 @@
+cell_line,status,n_cells
+HCC1806,filtered,227
+HCC1806,unfiltered,243
+MCF7,filtered,313
+MCF7,unfiltered,383

@@ -1,0 +1,4 @@
+cell_id,dataset,cell_line,technology,condition
+output.STAR.2_B3_Norm_S57_Aligned.sortedByCoord.out.bam,MCF7_SmartSeq,MCF7,SmartSeq,Normoxia
+output.STAR.2_B4_Norm_S58_Aligned.sortedByCoord.out.bam,MCF7_SmartSeq,MCF7,SmartSeq,Normoxia
+output.STAR.2_B5_Norm_S59_Aligned.sortedByCoord.out.bam,MCF7_SmartSeq,MCF7,SmartSeq,Normoxia

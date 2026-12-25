@@ -1,0 +1,13 @@
+dataset,method,setting,n_clusters,noise_fraction,silhouette,ari_condition,nmi_condition
+HCC1806_DropSeq,DBSCAN,"{'eps': 0.8, 'min_samples': 10}",0,1.0,,0.0,0.0
+HCC1806_DropSeq,DBSCAN,"{'eps': 1.2, 'min_samples': 10}",0,1.0,,0.0,0.0
+HCC1806_DropSeq,DBSCAN,"{'eps': 1.6, 'min_samples': 10}",0,1.0,,0.0,0.0
+HCC1806_SmartSeq,DBSCAN,"{'eps': 0.8, 'min_samples': 10}",0,1.0,,0.0,0.0
+HCC1806_SmartSeq,DBSCAN,"{'eps': 1.2, 'min_samples': 10}",0,1.0,,0.0,0.0
+HCC1806_SmartSeq,DBSCAN,"{'eps': 1.6, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_DropSeq,DBSCAN,"{'eps': 0.8, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_DropSeq,DBSCAN,"{'eps': 1.2, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_DropSeq,DBSCAN,"{'eps': 1.6, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_SmartSeq,DBSCAN,"{'eps': 0.8, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_SmartSeq,DBSCAN,"{'eps': 1.2, 'min_samples': 10}",0,1.0,,0.0,0.0
+MCF7_SmartSeq,DBSCAN,"{'eps': 1.6, 'min_samples': 10}",0,1.0,,0.0,0.0

@@ -1,0 +1,151 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,FactorAnalysis,32,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FastICA,32,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,FastICA,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,FastICA,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,FastICA,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,FastICA,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,FastICA,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_ica_cells=5000
+HCC1806_DropSeq,KernelPCA_linear,32,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_linear,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_linear,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_linear,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_linear,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_linear,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,32,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,MiniBatchSparsePCA,32,stored,False,True,14682,32.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_DropSeq,MiniBatchSparsePCA,64,stored,False,True,14682,64.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_DropSeq,MiniBatchSparsePCA,128,stored,False,True,14682,128.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_DropSeq,MiniBatchSparsePCA,256,skipped,False,True,14682,,Skipped: requested components exceed max_sparse_pca_components=128
+HCC1806_DropSeq,MiniBatchSparsePCA,512,skipped,False,True,14682,,Skipped: requested components exceed max_sparse_pca_components=128
+HCC1806_DropSeq,MiniBatchSparsePCA,1024,skipped,False,True,14682,,Skipped: requested components exceed max_sparse_pca_components=128
+HCC1806_DropSeq,PCA,32,stored,False,True,14682,32.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,64,stored,False,True,14682,64.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,128,stored,False,True,14682,128.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,256,stored,False,True,14682,256.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,512,stored,False,True,14682,512.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,1024,stored,False,True,14682,1024.0,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PLS_DA,32,stored,True,True,14682,32.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_DropSeq,PLS_DA,64,stored,True,True,14682,64.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_DropSeq,PLS_DA,128,stored,True,True,14682,128.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_DropSeq,PLS_DA,256,skipped,True,True,14682,,Skipped: requested components exceed max_pls_components=128
+HCC1806_DropSeq,PLS_DA,512,skipped,True,True,14682,,Skipped: requested components exceed max_pls_components=128
+HCC1806_DropSeq,PLS_DA,1024,skipped,True,True,14682,,Skipped: requested components exceed max_pls_components=128
+HCC1806_DropSeq,RandomProjection,32,stored,False,True,14682,32.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,64,stored,False,True,14682,64.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,128,stored,False,True,14682,128.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,256,stored,False,True,14682,256.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,512,stored,False,True,14682,512.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,1024,stored,False,True,14682,1024.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,FactorAnalysis,32,stored,False,True,182,32.0,sklearn FactorAnalysis used as practical PPCA-style model
+HCC1806_SmartSeq,FactorAnalysis,64,stored,False,True,182,64.0,sklearn FactorAnalysis used as practical PPCA-style model
+HCC1806_SmartSeq,FactorAnalysis,128,stored,False,True,182,128.0,sklearn FactorAnalysis used as practical PPCA-style model
+HCC1806_SmartSeq,FastICA,32,stored,False,True,182,32.0,"requested 32, fitted 32; max_iter=500, tol=1e-3"
+HCC1806_SmartSeq,FastICA,64,stored,False,True,182,64.0,"requested 64, fitted 64; max_iter=500, tol=1e-3"
+HCC1806_SmartSeq,FastICA,128,stored,False,True,182,128.0,"requested 128, fitted 128; max_iter=500, tol=1e-3"
+HCC1806_SmartSeq,KernelPCA_linear,32,stored,False,True,182,32.0,KernelPCA with {'kernel': 'linear'}
+HCC1806_SmartSeq,KernelPCA_linear,64,stored,False,True,182,64.0,KernelPCA with {'kernel': 'linear'}
+HCC1806_SmartSeq,KernelPCA_linear,128,stored,False,True,182,128.0,KernelPCA with {'kernel': 'linear'}
+HCC1806_SmartSeq,KernelPCA_poly,32,stored,False,True,182,32.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+HCC1806_SmartSeq,KernelPCA_poly,64,stored,False,True,182,64.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+HCC1806_SmartSeq,KernelPCA_poly,128,stored,False,True,182,128.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+HCC1806_SmartSeq,MiniBatchSparsePCA,32,stored,False,True,182,32.0,"Fitted on 182 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_SmartSeq,MiniBatchSparsePCA,64,stored,False,True,182,64.0,"Fitted on 182 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_SmartSeq,MiniBatchSparsePCA,128,stored,False,True,182,128.0,"Fitted on 182 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+HCC1806_SmartSeq,PCA,32,stored,False,True,182,32.0,Baseline PCA scores from Section 6.2
+HCC1806_SmartSeq,PCA,64,stored,False,True,182,64.0,Baseline PCA scores from Section 6.2
+HCC1806_SmartSeq,PCA,128,stored,False,True,182,128.0,Baseline PCA scores from Section 6.2
+HCC1806_SmartSeq,PLS_DA,32,stored,True,True,182,32.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_SmartSeq,PLS_DA,64,stored,True,True,182,64.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_SmartSeq,PLS_DA,128,stored,True,True,182,128.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_SmartSeq,RandomProjection,32,stored,False,True,182,32.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,RandomProjection,64,stored,False,True,182,64.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,RandomProjection,128,stored,False,True,182,128.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,RandomProjection,256,stored,False,True,182,256.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,RandomProjection,512,stored,False,True,182,512.0,Gaussian random projection baseline; random_state=42
+HCC1806_SmartSeq,RandomProjection,1024,stored,False,True,182,1024.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,FactorAnalysis,32,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FactorAnalysis,64,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FactorAnalysis,128,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FactorAnalysis,256,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FactorAnalysis,512,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FactorAnalysis,1024,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000
+MCF7_DropSeq,FastICA,32,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,FastICA,64,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,FastICA,128,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,FastICA,256,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,FastICA,512,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,FastICA,1024,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_ica_cells=5000
+MCF7_DropSeq,KernelPCA_linear,32,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_linear,64,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_linear,128,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_linear,256,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_linear,512,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_linear,1024,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,32,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,64,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,128,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,256,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,512,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,KernelPCA_poly,1024,skipped,False,True,21626,,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500
+MCF7_DropSeq,MiniBatchSparsePCA,32,stored,False,True,21626,32.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_DropSeq,MiniBatchSparsePCA,64,stored,False,True,21626,64.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_DropSeq,MiniBatchSparsePCA,128,stored,False,True,21626,128.0,"Fitted on 5000 stratified cells using first 512 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_DropSeq,MiniBatchSparsePCA,256,skipped,False,True,21626,,Skipped: requested components exceed max_sparse_pca_components=128
+MCF7_DropSeq,MiniBatchSparsePCA,512,skipped,False,True,21626,,Skipped: requested components exceed max_sparse_pca_components=128
+MCF7_DropSeq,MiniBatchSparsePCA,1024,skipped,False,True,21626,,Skipped: requested components exceed max_sparse_pca_components=128
+MCF7_DropSeq,PCA,32,stored,False,True,21626,32.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PCA,64,stored,False,True,21626,64.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PCA,128,stored,False,True,21626,128.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PCA,256,stored,False,True,21626,256.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PCA,512,stored,False,True,21626,512.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PCA,1024,stored,False,True,21626,1024.0,Baseline PCA scores from Section 6.2
+MCF7_DropSeq,PLS_DA,32,stored,True,True,21626,32.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_DropSeq,PLS_DA,64,stored,True,True,21626,64.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_DropSeq,PLS_DA,128,stored,True,True,21626,128.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_DropSeq,PLS_DA,256,skipped,True,True,21626,,Skipped: requested components exceed max_pls_components=128
+MCF7_DropSeq,PLS_DA,512,skipped,True,True,21626,,Skipped: requested components exceed max_pls_components=128
+MCF7_DropSeq,PLS_DA,1024,skipped,True,True,21626,,Skipped: requested components exceed max_pls_components=128
+MCF7_DropSeq,RandomProjection,32,stored,False,True,21626,32.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,RandomProjection,64,stored,False,True,21626,64.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,RandomProjection,128,stored,False,True,21626,128.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,RandomProjection,256,stored,False,True,21626,256.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,RandomProjection,512,stored,False,True,21626,512.0,Gaussian random projection baseline; random_state=42
+MCF7_DropSeq,RandomProjection,1024,stored,False,True,21626,1024.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,FactorAnalysis,32,stored,False,True,250,32.0,sklearn FactorAnalysis used as practical PPCA-style model
+MCF7_SmartSeq,FactorAnalysis,64,stored,False,True,250,64.0,sklearn FactorAnalysis used as practical PPCA-style model
+MCF7_SmartSeq,FactorAnalysis,128,stored,False,True,250,128.0,sklearn FactorAnalysis used as practical PPCA-style model
+MCF7_SmartSeq,FastICA,32,stored,False,True,250,32.0,"requested 32, fitted 32; max_iter=500, tol=1e-3"
+MCF7_SmartSeq,FastICA,64,stored,False,True,250,64.0,"requested 64, fitted 64; max_iter=500, tol=1e-3"
+MCF7_SmartSeq,FastICA,128,stored,False,True,250,128.0,"requested 128, fitted 128; max_iter=500, tol=1e-3"
+MCF7_SmartSeq,KernelPCA_linear,32,stored,False,True,250,32.0,KernelPCA with {'kernel': 'linear'}
+MCF7_SmartSeq,KernelPCA_linear,64,stored,False,True,250,64.0,KernelPCA with {'kernel': 'linear'}
+MCF7_SmartSeq,KernelPCA_linear,128,stored,False,True,250,128.0,KernelPCA with {'kernel': 'linear'}
+MCF7_SmartSeq,KernelPCA_poly,32,stored,False,True,250,32.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+MCF7_SmartSeq,KernelPCA_poly,64,stored,False,True,250,64.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+MCF7_SmartSeq,KernelPCA_poly,128,stored,False,True,250,128.0,"KernelPCA with {'kernel': 'poly', 'degree': 2, 'coef0': 1.0, 'gamma': None}"
+MCF7_SmartSeq,MiniBatchSparsePCA,32,stored,False,True,250,32.0,"Fitted on 250 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_SmartSeq,MiniBatchSparsePCA,64,stored,False,True,250,64.0,"Fitted on 250 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_SmartSeq,MiniBatchSparsePCA,128,stored,False,True,250,128.0,"Fitted on 250 stratified cells using first 128 PCA scores; transformed all cells; alpha=1.0, method=cd, batch_size=512, max_iter=100"
+MCF7_SmartSeq,PCA,32,stored,False,True,250,32.0,Baseline PCA scores from Section 6.2
+MCF7_SmartSeq,PCA,64,stored,False,True,250,64.0,Baseline PCA scores from Section 6.2
+MCF7_SmartSeq,PCA,128,stored,False,True,250,128.0,Baseline PCA scores from Section 6.2
+MCF7_SmartSeq,PLS_DA,32,stored,True,True,250,32.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_SmartSeq,PLS_DA,64,stored,True,True,250,64.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_SmartSeq,PLS_DA,128,stored,True,True,250,128.0,"Fitted on first 128 PCA scores; max_iter=300, tol=1e-5, cap=128"
+MCF7_SmartSeq,RandomProjection,32,stored,False,True,250,32.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,RandomProjection,64,stored,False,True,250,64.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,RandomProjection,128,stored,False,True,250,128.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,RandomProjection,256,stored,False,True,250,256.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,RandomProjection,512,stored,False,True,250,512.0,Gaussian random projection baseline; random_state=42
+MCF7_SmartSeq,RandomProjection,1024,stored,False,True,250,1024.0,Gaussian random projection baseline; random_state=42

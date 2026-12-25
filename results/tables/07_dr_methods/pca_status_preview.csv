@@ -1,0 +1,6 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,PCA,64,stored,False,True,14682,64,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,128,stored,False,True,14682,128,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,256,stored,False,True,14682,256,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,512,stored,False,True,14682,512,Baseline PCA scores from Section 6.2
+HCC1806_DropSeq,PCA,1024,stored,False,True,14682,1024,Baseline PCA scores from Section 6.2

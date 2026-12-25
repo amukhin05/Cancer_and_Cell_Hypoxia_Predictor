@@ -1,0 +1,5 @@
+held_out_dataset,best_single_accuracy_train_dataset,multi_train_datasets,n_shared_genes,multi_dataset_accuracy,best_single_accuracy,accuracy_improvement
+MCF7_SmartSeq,HCC1806_DropSeq,HCC1806_SmartSeq + MCF7_DropSeq + HCC1806_DropSeq,1688,0.988,0.936,0.051999999999999935
+HCC1806_SmartSeq,MCF7_SmartSeq,MCF7_SmartSeq + MCF7_DropSeq + HCC1806_DropSeq,1629,0.9835164835164835,0.9395604395604396,0.04395604395604391
+HCC1806_DropSeq,MCF7_DropSeq,MCF7_SmartSeq + HCC1806_SmartSeq + MCF7_DropSeq,1418,0.5257458111973845,0.5239068246832856,0.0018389865140988615
+MCF7_DropSeq,HCC1806_DropSeq,MCF7_SmartSeq + HCC1806_SmartSeq + HCC1806_DropSeq,1354,0.7018866179598632,0.7342088227134005,-0.03232220475353731

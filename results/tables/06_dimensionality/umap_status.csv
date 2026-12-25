@@ -1,0 +1,13 @@
+dataset,n_neighbors,min_dist,status,n_cells_embedded,details
+MCF7_SmartSeq,10,0.01,stored,250,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+MCF7_SmartSeq,15,0.01,stored,250,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+MCF7_SmartSeq,30,0.1,stored,250,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+HCC1806_SmartSeq,10,0.01,stored,182,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+HCC1806_SmartSeq,15,0.01,stored,182,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+HCC1806_SmartSeq,30,0.1,stored,182,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+MCF7_DropSeq,10,0.01,skipped,0,Skipped for large dataset; only 1 default UMAP setting is run
+MCF7_DropSeq,30,0.1,skipped,0,Skipped for large dataset; only 1 default UMAP setting is run
+MCF7_DropSeq,15,0.01,stored,5000,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs
+HCC1806_DropSeq,10,0.01,skipped,0,Skipped for large dataset; only 1 default UMAP setting is run
+HCC1806_DropSeq,30,0.1,skipped,0,Skipped for large dataset; only 1 default UMAP setting is run
+HCC1806_DropSeq,15,0.01,stored,5000,UMAP fitted on stratified sample of at most 5000 cells using 32 PCs

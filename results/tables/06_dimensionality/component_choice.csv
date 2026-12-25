@@ -1,0 +1,5 @@
+dataset,available_components,candidate_grid,components_for_80pct_variance,components_for_90pct_variance
+MCF7_SmartSeq,128,"[32, 64, 128]",,
+HCC1806_SmartSeq,128,"[32, 64, 128]",118.0,
+MCF7_DropSeq,1024,"[32, 64, 128, 256, 512, 1024]",,
+HCC1806_DropSeq,1024,"[32, 64, 128, 256, 512, 1024]",,

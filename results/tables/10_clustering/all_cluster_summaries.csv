@@ -1,0 +1,22 @@
+dataset,method,setting,cluster,n_cells,dominant_label,dominant_fraction,interpretation
+HCC1806_DropSeq,KMeans,2,0,5371,Normoxia,0.5231800409607149,mixed clusters
+HCC1806_DropSeq,KMeans,2,1,9311,Hypoxia,0.6807002470196541,mixed clusters
+HCC1806_DropSeq,KMeans_Full,2,0,14679,Hypoxia,0.6061720825669323,mixed clusters
+HCC1806_DropSeq,KMeans_Full,2,1,3,Normoxia,0.6666666666666666,mixed clusters
+HCC1806_SmartSeq,Hierarchical,2,0,170,Hypoxia,0.5176470588235295,mixed clusters
+HCC1806_SmartSeq,Hierarchical,2,1,12,Hypoxia,0.75,mixed clusters
+HCC1806_SmartSeq,KMeans,2,0,151,Hypoxia,0.5364238410596026,mixed clusters
+HCC1806_SmartSeq,KMeans,2,1,31,Hypoxia,0.5161290322580645,mixed clusters
+HCC1806_SmartSeq,KMeans_Full,2,0,16,Hypoxia,0.625,mixed clusters
+HCC1806_SmartSeq,KMeans_Full,2,1,166,Hypoxia,0.5240963855421686,mixed clusters
+MCF7_DropSeq,KMeans,2,0,6871,Hypoxia,0.944695095328191,clear label-skewed clusters
+MCF7_DropSeq,KMeans,2,1,14755,Normoxia,0.8353100643849543,clear label-skewed clusters
+MCF7_DropSeq,KMeans_Full,3,0,21602,Normoxia,0.5874918988982502,partial label structure
+MCF7_DropSeq,KMeans_Full,3,1,21,Normoxia,0.5238095238095238,partial label structure
+MCF7_DropSeq,KMeans_Full,3,2,3,Normoxia,1.0,partial label structure
+MCF7_SmartSeq,Hierarchical,2,0,127,Normoxia,0.9921259842519685,clear label-skewed clusters
+MCF7_SmartSeq,Hierarchical,2,1,123,Hypoxia,1.0,clear label-skewed clusters
+MCF7_SmartSeq,KMeans,2,0,127,Normoxia,0.9921259842519685,clear label-skewed clusters
+MCF7_SmartSeq,KMeans,2,1,123,Hypoxia,1.0,clear label-skewed clusters
+MCF7_SmartSeq,KMeans_Full,2,0,123,Hypoxia,1.0,clear label-skewed clusters
+MCF7_SmartSeq,KMeans_Full,2,1,127,Normoxia,0.9921259842519685,clear label-skewed clusters

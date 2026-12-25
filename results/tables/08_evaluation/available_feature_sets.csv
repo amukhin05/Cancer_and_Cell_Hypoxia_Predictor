@@ -1,0 +1,25 @@
+dataset,method,component_settings,max_components,n_feature_sets,supervised,scaling_required
+HCC1806_DropSeq,MiniBatchSparsePCA,"[32, 64, 128]",128,3,False,True
+HCC1806_DropSeq,PCA,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True
+HCC1806_DropSeq,PLS_DA,"[32, 64, 128]",128,3,True,True
+HCC1806_DropSeq,RandomProjection,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True
+HCC1806_SmartSeq,FactorAnalysis,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,FastICA,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,KernelPCA_linear,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,KernelPCA_poly,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,MiniBatchSparsePCA,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,PCA,"[32, 64, 128]",128,3,False,True
+HCC1806_SmartSeq,PLS_DA,"[32, 64, 128]",128,3,True,True
+HCC1806_SmartSeq,RandomProjection,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True
+MCF7_DropSeq,MiniBatchSparsePCA,"[32, 64, 128]",128,3,False,True
+MCF7_DropSeq,PCA,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True
+MCF7_DropSeq,PLS_DA,"[32, 64, 128]",128,3,True,True
+MCF7_DropSeq,RandomProjection,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True
+MCF7_SmartSeq,FactorAnalysis,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,FastICA,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,KernelPCA_linear,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,KernelPCA_poly,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,MiniBatchSparsePCA,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,PCA,"[32, 64, 128]",128,3,False,True
+MCF7_SmartSeq,PLS_DA,"[32, 64, 128]",128,3,True,True
+MCF7_SmartSeq,RandomProjection,"[32, 64, 128, 256, 512, 1024]",1024,6,False,True

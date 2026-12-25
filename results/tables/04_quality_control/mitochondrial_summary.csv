@@ -1,0 +1,5 @@
+dataset,n_cells,n_mt_genes,median_mt_fraction,cells_above_10pct_mt
+HCC1806 filtered,227,35,0.018524649608223368,0
+HCC1806 unfiltered,243,36,0.018409451658807544,1
+MCF7 filtered,313,36,0.017162329688943094,0
+MCF7 unfiltered,383,36,0.015280717828820574,2

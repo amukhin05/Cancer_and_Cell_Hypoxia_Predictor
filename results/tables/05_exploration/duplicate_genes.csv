@@ -1,0 +1,5 @@
+matrix,n_genes,duplicate_symbols,duplicate_rows
+MCF7_SmartSeq,3000,0,1
+HCC1806_SmartSeq,3000,0,1
+MCF7_DropSeq,3000,0,0
+HCC1806_DropSeq,3000,0,0

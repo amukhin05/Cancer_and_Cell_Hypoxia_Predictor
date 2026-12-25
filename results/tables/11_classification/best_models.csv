@@ -1,0 +1,5 @@
+dataset,model,mean_roc_auc,std_roc_auc,mean_f1,mean_balanced_accuracy,mean_accuracy,best_params
+HCC1806_DropSeq,RandomForest_ANOVA,0.9901219696928955,0.0015269917190776949,0.956381759850713,0.9376835603169225,0.9459998057985262,"{'clf__max_depth': 20, 'clf__max_features': 'log2', 'select__k': 500}"
+HCC1806_SmartSeq,RandomForest_ANOVA,1.0,0.0,0.9897435897435898,0.9891176470588234,0.989039039039039,"{'clf__max_depth': None, 'clf__max_features': 'sqrt', 'select__k': 'all'}"
+MCF7_DropSeq,Logistic_L2_ANOVA,0.9934802507442081,0.0017942209515429473,0.9585337789789493,0.9648931590516155,0.9657508080168468,"{'clf__C': 0.1, 'select__k': 100}"
+MCF7_SmartSeq,Logistic_L2_ANOVA,1.0,0.0,1.0,1.0,1.0,"{'clf__C': 0.1, 'select__k': 100}"

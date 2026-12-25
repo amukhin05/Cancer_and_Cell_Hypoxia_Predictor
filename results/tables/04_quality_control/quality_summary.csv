@@ -1,0 +1,5 @@
+cell_line,status,n_cells,library_median,library_q1,genes_median,genes_q1,zero_median,zero_q3,mito_median,mito_max
+HCC1806,filtered,227,2157007,1028006,10832,10193,0.445,0.477,0.019,0.049
+HCC1806,unfiltered,243,2067645,991062,10831,10117,0.537,0.568,0.018,0.492
+MCF7,filtered,313,1199011,880121,10203,9264,0.461,0.511,0.017,0.075
+MCF7,unfiltered,383,1129334,598750,9907,8456,0.568,0.631,0.015,0.31

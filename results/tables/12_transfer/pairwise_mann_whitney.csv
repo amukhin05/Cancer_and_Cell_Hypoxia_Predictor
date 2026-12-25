@@ -1,0 +1,19 @@
+metric,category_1,category_2,U,p_value
+accuracy,Cell + Technology Shift,Cell-Type Shift,3.0,0.2
+accuracy,Cell + Technology Shift,Technology Shift,8.0,1.0
+accuracy,Cell + Technology Shift,Within Dataset,0.0,0.029401048190339642
+accuracy,Cell-Type Shift,Technology Shift,15.0,0.05714285714285714
+accuracy,Cell-Type Shift,Within Dataset,0.0,0.029401048190339642
+accuracy,Technology Shift,Within Dataset,0.0,0.029401048190339642
+f1,Cell + Technology Shift,Cell-Type Shift,4.0,0.30942406036465897
+f1,Cell + Technology Shift,Technology Shift,7.5,1.0
+f1,Cell + Technology Shift,Within Dataset,0.0,0.028429535998796527
+f1,Cell-Type Shift,Technology Shift,14.0,0.11428571428571428
+f1,Cell-Type Shift,Within Dataset,0.0,0.029401048190339642
+f1,Technology Shift,Within Dataset,0.0,0.029401048190339642
+roc_auc,Cell + Technology Shift,Cell-Type Shift,5.0,0.4857142857142857
+roc_auc,Cell + Technology Shift,Technology Shift,6.0,0.6857142857142857
+roc_auc,Cell + Technology Shift,Within Dataset,0.0,0.029401048190339642
+roc_auc,Cell-Type Shift,Technology Shift,8.0,1.0
+roc_auc,Cell-Type Shift,Within Dataset,0.0,0.029401048190339642
+roc_auc,Technology Shift,Within Dataset,2.0,0.11021018267342113

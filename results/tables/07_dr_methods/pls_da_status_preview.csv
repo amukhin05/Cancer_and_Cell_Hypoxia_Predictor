@@ -1,0 +1,6 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,PLS_DA,512,skipped,True,True,14682,,Skipped: requested components exceed max_pls_components=128
+HCC1806_DropSeq,PLS_DA,1024,skipped,True,True,14682,,Skipped: requested components exceed max_pls_components=128
+HCC1806_DropSeq,PLS_DA,32,stored,True,True,14682,32.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_DropSeq,PLS_DA,64,stored,True,True,14682,64.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"
+HCC1806_DropSeq,PLS_DA,128,stored,True,True,14682,128.0,"Fitted on first 512 PCA scores; max_iter=300, tol=1e-5, cap=128"

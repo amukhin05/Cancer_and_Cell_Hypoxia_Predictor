@@ -1,0 +1,9 @@
+method,skipped,stored
+FactorAnalysis,12,6
+FastICA,12,6
+KernelPCA_linear,12,6
+KernelPCA_poly,12,6
+MiniBatchSparsePCA,6,12
+PCA,0,18
+PLS_DA,6,12
+RandomProjection,0,24

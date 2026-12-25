@@ -1,0 +1,6 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,KernelPCA_poly,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500
+HCC1806_DropSeq,KernelPCA_poly,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500

@@ -1,0 +1,5 @@
+dataset,cell_line,technology,genes,cells,hypoxia_cells,normoxia_cells,pct_hypoxia
+MCF7_SmartSeq,MCF7,SmartSeq,3000,250,124,126,49.6
+HCC1806_SmartSeq,HCC1806,SmartSeq,3000,182,97,85,53.2967032967033
+MCF7_DropSeq,MCF7,DropSeq,3000,21626,8921,12705,41.25127161749746
+HCC1806_DropSeq,HCC1806,DropSeq,3000,14682,8899,5783,60.61163329246697

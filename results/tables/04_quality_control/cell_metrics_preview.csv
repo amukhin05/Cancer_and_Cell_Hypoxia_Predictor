@@ -1,0 +1,6 @@
+cell_id,cell_line,status,n_mt_genes,library_size,genes_detected,frac_zeros,mito_fraction
+output.STAR.PCRPlate1A10_Normoxia_S123_Aligned.sortedByCoord.out.bam,HCC1806,unfiltered,36,2329439,10796,0.5385535989057959,0.036416922701131046
+output.STAR.PCRPlate1A12_Normoxia_S26_Aligned.sortedByCoord.out.bam,HCC1806,unfiltered,36,4858841,11251,0.5191058300564199,0.024705891796006497
+output.STAR.PCRPlate1A1_Hypoxia_S97_Aligned.sortedByCoord.out.bam,HCC1806,unfiltered,36,226818,9887,0.5774063942554283,0.006644093502279361
+output.STAR.PCRPlate1A2_Hypoxia_S104_Aligned.sortedByCoord.out.bam,HCC1806,unfiltered,36,3525520,7597,0.6752863737391007,0.01241689169257301
+output.STAR.PCRPlate1A3_Hypoxia_S4_Aligned.sortedByCoord.out.bam,HCC1806,unfiltered,36,835249,10136,0.5667635493246709,0.011424138191126238

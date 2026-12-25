@@ -1,0 +1,6 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,RandomProjection,64,stored,False,True,14682,64.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,128,stored,False,True,14682,128.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,256,stored,False,True,14682,256.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,512,stored,False,True,14682,512.0,Gaussian random projection baseline; random_state=42
+HCC1806_DropSeq,RandomProjection,1024,stored,False,True,14682,1024.0,Gaussian random projection baseline; random_state=42

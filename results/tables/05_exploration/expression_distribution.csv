@@ -1,0 +1,6 @@
+dataset,genes,cells,% zero,mean,nonzero mean,nonzero median,max
+MCF7_SmartSeq_unf,22934,383,60.22,43.37,109.01,28.0,190556
+MCF7_SmartSeq_norm3k,3000,250,63.62,115.9,318.6,66.0,107556
+HCC1806_SmartSeq_norm3k,3000,182,70.65,167.53,570.86,103.0,109881
+MCF7_DropSeq_norm3k,3000,21626,97.53,0.04,1.45,1.0,175
+HCC1806_DropSeq_norm3k,3000,14682,97.64,0.04,1.5,1.0,110

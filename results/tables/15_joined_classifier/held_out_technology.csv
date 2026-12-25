@@ -1,0 +1,3 @@
+accuracy,balanced_accuracy,f1,roc_auc,held_out_technology,train_datasets,test_datasets,n_genes
+0.4908009254158863,0.5,0.6584392550990246,0.4779453554609512,DropSeq,MCF7_SmartSeq + HCC1806_SmartSeq,MCF7_DropSeq + HCC1806_DropSeq,70
+0.46064814814814814,0.45483691106774465,0.5724770642201835,0.44270978533593536,SmartSeq,MCF7_DropSeq + HCC1806_DropSeq,MCF7_SmartSeq + HCC1806_SmartSeq,70

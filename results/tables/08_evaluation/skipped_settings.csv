@@ -1,0 +1,13 @@
+dataset,method,details,skipped_settings
+HCC1806_DropSeq,FactorAnalysis,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000,"[32, 64, 128, 256, 512, 1024]"
+HCC1806_DropSeq,FastICA,Skipped: 14682 cells exceeds max_ica_cells=5000,"[32, 64, 128, 256, 512, 1024]"
+HCC1806_DropSeq,KernelPCA_linear,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500,"[32, 64, 128, 256, 512, 1024]"
+HCC1806_DropSeq,KernelPCA_poly,Skipped: 14682 cells exceeds max_kernel_pca_cells=1500,"[32, 64, 128, 256, 512, 1024]"
+HCC1806_DropSeq,MiniBatchSparsePCA,Skipped: requested components exceed max_sparse_pca_components=128,"[256, 512, 1024]"
+HCC1806_DropSeq,PLS_DA,Skipped: requested components exceed max_pls_components=128,"[256, 512, 1024]"
+MCF7_DropSeq,FactorAnalysis,Skipped: 21626 cells exceeds max_factor_analysis_cells=5000,"[32, 64, 128, 256, 512, 1024]"
+MCF7_DropSeq,FastICA,Skipped: 21626 cells exceeds max_ica_cells=5000,"[32, 64, 128, 256, 512, 1024]"
+MCF7_DropSeq,KernelPCA_linear,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500,"[32, 64, 128, 256, 512, 1024]"
+MCF7_DropSeq,KernelPCA_poly,Skipped: 21626 cells exceeds max_kernel_pca_cells=1500,"[32, 64, 128, 256, 512, 1024]"
+MCF7_DropSeq,MiniBatchSparsePCA,Skipped: requested components exceed max_sparse_pca_components=128,"[256, 512, 1024]"
+MCF7_DropSeq,PLS_DA,Skipped: requested components exceed max_pls_components=128,"[256, 512, 1024]"

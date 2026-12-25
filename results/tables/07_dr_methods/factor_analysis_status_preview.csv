@@ -1,0 +1,6 @@
+dataset,method,n_components,status,supervised,scaling_required,n_cells,n_features_out,details
+HCC1806_DropSeq,FactorAnalysis,64,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,128,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,256,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,512,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000
+HCC1806_DropSeq,FactorAnalysis,1024,skipped,False,True,14682,,Skipped: 14682 cells exceeds max_factor_analysis_cells=5000

@@ -1,0 +1,17 @@
+dataset,method,setting,n_clusters,noise_fraction,silhouette,ari_condition,nmi_condition
+HCC1806_DropSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.7234028061571993,,0.017973109673380994,0.004904970019394798
+HCC1806_DropSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.5557144803160332,,0.003425535340550097,0.0012465314419431003
+HCC1806_DropSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.7112791172864732,,0.016880882592255037,0.004587922412187643
+HCC1806_DropSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.5453616673477728,,0.00301308791231557,0.0012082561620918274
+HCC1806_SmartSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.41208791208791207,,0.00045446061110385394,0.005951126398831706
+HCC1806_SmartSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.29120879120879123,,-0.0022928871028100317,0.006434729862923945
+HCC1806_SmartSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.3241758241758242,,0.0005619703849273056,0.008753253452276712
+HCC1806_SmartSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.24175824175824176,,-0.0008502445097827238,0.011141967396436537
+MCF7_DropSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.7140941459354481,,0.11897995803191776,0.07576767255468117
+MCF7_DropSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.5391658189216684,,0.07955719654549333,0.05531378792546434
+MCF7_DropSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.701840377323592,,0.11894348241204389,0.07517757985135466
+MCF7_DropSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.5290853602145565,,0.076428142916505,0.05426017629507384
+MCF7_SmartSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.4,,0.024460627678283917,0.021226251775740897
+MCF7_SmartSeq,KNNGraph_Full,"{'n_neighbors': 50, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.268,,0.00607021327883258,0.008545203382396872
+MCF7_SmartSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.25, 'min_cluster_size': 20}",1,0.312,,0.007384412243511787,0.009067704021675147
+MCF7_SmartSeq,KNNGraph_Full,"{'n_neighbors': 75, 'distance_quantile': 0.4, 'min_cluster_size': 20}",1,0.204,,0.013789436756174776,0.019735274851184637

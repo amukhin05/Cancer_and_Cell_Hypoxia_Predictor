@@ -1,0 +1,9 @@
+matrix,all_columns_numeric,non_numeric_columns,missing_values
+MCF7_SmartSeq,True,0,0
+HCC1806_SmartSeq,True,0,0
+MCF7_DropSeq,True,0,0
+HCC1806_DropSeq,True,0,0
+MCF7_SmartSeq_unfiltered,True,0,0
+MCF7_SmartSeq_filtered,True,0,0
+HCC1806_SmartSeq_unfiltered,True,0,0
+HCC1806_SmartSeq_filtered,True,0,0
